@@ -1,0 +1,24 @@
+.DS_Store
+.~*
+
+# 工程与过程素材(不进仓库)
+音乐裁剪/
+齐头工程/
+下载*.png
+recap_check.png
+bpm_check_audio_vs_logic.png
+chroma_ssm.png
+novelty_curve.png
+
+# 工作版文档与备考卡(不公开)
+报告大纲.docx
+报告完整稿.docx
+面试备考·MIR问答卡.docx
+
+# 构建脚本与源笔记本(仓库只放成品)
+scripts/
+cells/
+MIR_Analysis_publish.ipynb
+
+# 大文件:WAV 母带不上传,仓库用 m4a(AAC 256k,分析口径)
+*.wav
