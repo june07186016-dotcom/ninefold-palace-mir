@@ -14,15 +14,15 @@ This repository holds a single-track music information retrieval (MIR) study of 
 ## Repository Contents
 
 - `MIR_Analysis.ipynb`: the complete analysis in the same order as the report: data checks and time alignment, stereo field, key, tempo cross-check, loudness, automatic structure segmentation, and part comparison, with all code, figures, and outputs.
-- `(九阙沉吟)-刘珊君.m4a`: the audio used in the analysis (AAC-transcoded version, 48 kHz stereo, 300.75 s).
+- `Meditations of the Ninefold Palace(九阙沉吟).m4a`: the audio used in the analysis (AAC-transcoded version, 48 kHz stereo, 300.75 s).
 - `MIR Analysis Report.pdf`: the formal report. Section 3 surveys the methods, Section 7 is the development log, and Section 9 is the statement of AI use.
 
 ## Reproduction
 
-The notebook loads the audio by the file name `(九阙沉吟)-刘珊君.m4a` from its own folder.
+The notebook loads the audio by the file name `Meditations of the Ninefold Palace(九阙沉吟).m4a` from its own folder.
 
 1. Open `MIR_Analysis.ipynb` in Google Colab (or run it locally with Jupyter).
-2. In Colab, upload the m4a file to the runtime so that it sits at the path `(九阙沉吟)-刘珊君.m4a`.
+2. In Colab, upload the m4a file to the runtime so that it sits at the path `Meditations of the Ninefold Palace(九阙沉吟).m4a`.
 3. Run all cells from the top.
 
 ## Division of Work
