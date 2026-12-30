@@ -2,6 +2,10 @@
 
 This repository holds a single-track music information retrieval (MIR) study of my graduation composition, Meditations of the Ninefold Palace: an instrumental piece in F minor, 300.75 s long, whose roughly 70 tracks mix a live-recorded erhu with MIDI instruments (xiao, dizi, guzheng, yangqin, strings, piano, drums, and synthesizers). The analysis asks how much of the structure written into the piece an algorithm can read back from the audio alone. Every estimate is checked against the ground truth in my Logic Pro project: the key, the tempo track, the time signature, and my compositional segmentation. The split this analysis reveals holds beyond music: automated story segmentation of news text, scene-boundary detection in short video, and chapter recognition in podcasts each face the same division between surface features and structure carried by temporal intent.
 
+▶ Listen to the piece: https://cdn.jsdelivr.net/gh/june07186016-dotcom/ninefold-palace-mir@main/listen.svg
+
+▶ Stream it on NetEase Cloud Music: https://163cn.tv/boq6AzXT
+
 ## Main Findings
 
 1. **Stereo field.** The width arc follows the form. The introduction is the narrowest part (36.5%) and the climax the widest (46.1%). The widest moment of the whole piece is the closing breath at 297.7 s (60.2%), where the last breath of the xiao keeps sounding on the sides after the pitched notes end.

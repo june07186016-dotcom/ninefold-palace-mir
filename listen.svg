@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="200">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="16" y="36" font-family="sans-serif" font-size="14" fill="#1f2328">The audio plays in a separate window.</text>
+  <a id="open" xlink:href="https://cdn.jsdelivr.net/gh/june07186016-dotcom/ninefold-palace-mir@main/Meditations%20of%20the%20Ninefold%20Palace%28%E4%B9%9D%E9%98%99%E6%B2%89%E5%90%9F%29.m4a" onclick="var w = window.open(this.href.baseVal, '_blank', 'width=480,height=320'); if (w) { location.replace(REPO); event.preventDefault(); }">
+    <text x="16" y="60" font-family="sans-serif" font-size="14" fill="#0969da">Open it here if no window appeared.</text>
+  </a>
+  <script>
+    var REPO = 'https://github.com/june07186016-dotcom/ninefold-palace-mir';
+    var AUDIO = document.getElementById('open').href.baseVal;
+    var w = window.open(AUDIO, '_blank', 'width=480,height=320');
+    if (w) location.replace(REPO);
+  </script>
+</svg>
